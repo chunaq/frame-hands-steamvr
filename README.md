@@ -1,5 +1,23 @@
 # Frame Hands
 
+> ## Frame Hands has moved into Frametop
+>
+> This repo is archived and no longer updated. Everything is now in
+> **[Frametop](https://github.com/Frametop/frametop)** (0.4.2-exp.5 or newer):
+>
+> | What | Where it is now |
+> | --- | --- |
+> | Touches that touch (avatar fingertips meet) | Frametop, `HANDS_TOUCH_MEET` ([#128](https://github.com/Frametop/frametop/pull/128)) |
+> | Glove looks for the drawn hands | Frametop, `HANDS_VIEW_STYLE` ([#129](https://github.com/Frametop/frametop/pull/129)) |
+> | Real hands from the cameras (passthrough hands) | Frametop, `HANDS_VIEW_MODEL=camera` ([#130](https://github.com/Frametop/frametop/pull/130)) |
+> | Hands in **PC** VRChat / SteamVR over Steam Link | Frametop's `ft-handspcvr` with [UmeFrame](https://github.com/Minty245/UmeFrame)'s `driver_fht` on the PC (see Frametop's `hands/pcvr/README.md`) |
+>
+> **To switch:** uninstall Frame Hands (see [Uninstall](#uninstall)), install Frametop, and turn on
+> what you want in Frametop Settings. For PC games, install UmeFrame's PC driver and set
+> `HANDS_PCVR=1` on the Frame.
+>
+> Thanks to everyone who tried Frame Hands!
+
 **Steam Frame hand tracking for SteamVR and VRChat, powered by [Frametop](https://github.com/Frametop/frametop).**
 
 Frame Hands brings the hand tracking that Frametop runs on your Steam Frame into SteamVR on your
@@ -44,10 +62,6 @@ Nothing else to install: no Python, no runtime, no program running in the backgr
 It installs the driver to `%USERPROFILE%\FrameHands` and registers it with SteamVR.
 
 ### 2. On the Steam Frame
-
-> **Coming to Frametop:** with the Frametop maintainer's OK, the headset part of Frame Hands is
-> being contributed to Frametop itself, as an optional setting. Once a Frametop release includes
-> it, you'll just turn that setting on instead of running the commands below. Until then, use them.
 
 In Desktop Mode, open a terminal (or SSH in) and run:
 
